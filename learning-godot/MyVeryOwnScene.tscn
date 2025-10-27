@@ -1,0 +1,47 @@
+[gd_scene load_steps=2 format=3 uid="uid://cc7jb0j7psmbe"]
+
+[ext_resource type="Texture2D" uid="uid://bmeltn1714pgm" path="res://icon.svg" id="1_hiy4x"]
+
+[node name="MyVeryOwnScene" type="Node2D"]
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+position = Vector2(430, 182)
+scale = Vector2(0.44000125, 0.44000125)
+texture = ExtResource("1_hiy4x")
+
+[node name="Sprite2D3" type="Sprite2D" parent="."]
+position = Vector2(534, 293)
+scale = Vector2(0.44000125, 0.44000125)
+texture = ExtResource("1_hiy4x")
+
+[node name="Sprite2D4" type="Sprite2D" parent="."]
+position = Vector2(539, 442)
+scale = Vector2(2.0800018, 0.44000125)
+texture = ExtResource("1_hiy4x")
+
+[node name="Sprite2D5" type="Sprite2D" parent="."]
+position = Vector2(740.00006, 299)
+scale = Vector2(0.16000187, 3.5215638)
+texture = ExtResource("1_hiy4x")
+
+[node name="Sprite2D6" type="Sprite2D" parent="."]
+position = Vector2(344, 299)
+scale = Vector2(0.16000187, 3.5215638)
+texture = ExtResource("1_hiy4x")
+
+[node name="Sprite2D7" type="Sprite2D" parent="."]
+position = Vector2(540, 85)
+rotation = 1.5707964
+scale = Vector2(0.16000187, 3.5215638)
+texture = ExtResource("1_hiy4x")
+
+[node name="Sprite2D8" type="Sprite2D" parent="."]
+position = Vector2(540, 517)
+rotation = 1.5707964
+scale = Vector2(0.16000187, 3.5215638)
+texture = ExtResource("1_hiy4x")
+
+[node name="Sprite2D2" type="Sprite2D" parent="."]
+position = Vector2(671, 182)
+scale = Vector2(0.44000125, 0.44000125)
+texture = ExtResource("1_hiy4x")
